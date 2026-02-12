@@ -2,21 +2,6 @@
 
 Clarity is a modern, full-stack personal expense tracking application that helps you understand your finances better. Built with React, TypeScript, Python FastAPI, and SQLite.
 
-- login page
-![Clarity Screenshot](screenshots/clarity_login.png)
-- Dashboard (light)
-![Clarity Screenshot](screenshots/clarity_dashboard_light.png)
-- Dashboard (dark)
-![Clarity Screenshot](screenshots/clarity_dashboard_dark.png)
-- Transactions List
-![Clarity Screenshot](screenshots/clarity_transactions.png)
-- Create Transactions
-![Clarity Screenshot](screenshots/clarity_add_transactions.png)
-- Category field
-![Clarity Screenshot](screenshots/clarity_category.png)
-- Expense/Income Details form
-![Clarity Screenshot](screenshots/clarity_details.png)
-
 ## Features
 
 ### Core Features
@@ -245,6 +230,23 @@ For testing purposes, you can create any account:
 ## Contact
 
 For questions or support, please open an issue on GitHub.
+
+
+## Appendix
+- login page
+![Clarity Screenshot](screenshots/clarity_login.png)
+- Dashboard (light)
+![Clarity Screenshot](screenshots/clarity_dashboard_light.png)
+- Dashboard (dark)
+![Clarity Screenshot](screenshots/clarity_dashboard_dark.png)
+- Transactions List
+![Clarity Screenshot](screenshots/clarity_transactions.png)
+- Create Transactions
+![Clarity Screenshot](screenshots/clarity_add_transactions.png)
+- Category field
+![Clarity Screenshot](screenshots/clarity_category.png)
+- Expense/Income Details form
+![Clarity Screenshot](screenshots/clarity_details.png)
 
 ---
 
