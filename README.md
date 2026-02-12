@@ -2,7 +2,20 @@
 
 Clarity is a modern, full-stack personal expense tracking application that helps you understand your finances better. Built with React, TypeScript, Python FastAPI, and SQLite.
 
-![Clarity Screenshot](screenshot.png)
+- login page
+![Clarity Screenshot](screenshots/clarity_login.png)
+- Dashboard (light)
+![Clarity Screenshot](screenshots/clarity_dashboard_light.png)
+- Dashboard (dark)
+![Clarity Screenshot](screenshots/clarity_dashboard_dark.png)
+- Transactions List
+![Clarity Screenshot](screenshots/clarity_transactions.png)
+- Create Transactions
+![Clarity Screenshot](screenshots/clarity_add_transactions.png)
+- Category field
+![Clarity Screenshot](screenshots/clarity_category.png)
+- Expense/Income Details form
+![Clarity Screenshot](screenshots/clarity_details.png)
 
 ## Features
 
@@ -221,20 +234,6 @@ DATABASE_URL=sqlite:///./clarity.db
 9. **API Rate Limiting**: Better security measures
 10. **Unit & Integration Tests**: Comprehensive test coverage
 
-## Deployment
-
-### Backend (Railway/Render)
-1. Create account on Railway or Render
-2. Connect your GitHub repository
-3. Set environment variables
-4. Deploy!
-
-### Frontend (Vercel/Netlify)
-1. Create account on Vercel or Netlify
-2. Connect your GitHub repository
-3. Build command: `npm run build`
-4. Output directory: `dist`
-5. Deploy!
 
 ## Test Account
 
